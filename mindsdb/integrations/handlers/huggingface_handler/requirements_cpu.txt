@@ -3,4 +3,4 @@ evaluate
 nltk>=3.9
 huggingface-hub
 # Needs to be installed with `pip install --extra-index-url https://download.pytorch.org/whl/ .[huggingface_cpu]`
-torch==2.2.0+cpu
+torch==2.8.0
