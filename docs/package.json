@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "mintlify": "^4.0.329",
+    "mintlify": "^4.2.340",
     "sharp": "^0.33.2"
   }
 }
